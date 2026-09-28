@@ -1,1 +1,1 @@
-[]()
+[Catocala hermia, the Hermia underwing, is a moth of the family Erebidae. The species was first described by Henry Edwards in 1880. It is found throughout the Great Plains of North America, from southern Saskatchewan and Alberta south and west to Texas, Arizona and California.]()
