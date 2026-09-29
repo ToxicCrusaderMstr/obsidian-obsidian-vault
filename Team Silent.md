@@ -1,2 +1,2 @@
 #Люди
-Team Silent was a Japanese development team within Konami Computer Entertainment Tokyo (KCET), responsible for the first four games in the Silent Hill franchise by Konami released from 1999 to 2004. KCET was merged into the parent company on April 1, 2005. Konami Digital Entertainment (KDE) was established by the parent company on March 31, 2006.
+Team Silent was a Japanese development team within Konami Computer Entertainment Tokyo (KCET), responsible for the first four games in the Silent_Hill franchise by Konami released from 1999 to 2004. KCET was merged into the parent company on April 1, 2005. Konami Digital Entertainment (KDE) was established by the parent company on March 31, 2006.
