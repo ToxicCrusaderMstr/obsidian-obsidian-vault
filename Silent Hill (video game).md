@@ -1,4 +1,4 @@
-
+3
 Silent Hill is a 1999 [[survival horror]] video game developed by Konami's [[Team Silent]] and published by Konami for the PlayStation. It is the first installment in the Silent Hill video game series. The game follows Harry Mason as he searches for his missing adopted daughter in the eponymous fictional American town of Silent Hill. Stumbling upon a cult conducting a rite to revive a deity it worships, he discovers her true origin. Five game endings are possible, depending on the actions taken by the player, including one joke ending.
 
 Unlike earlier [[Survival horror]] games that used pre-rendering backgrounds, Silent Hill uses a third-person view with real-time rendering of 3D environments. To mitigate the limitations of the console hardware, developers used distance fog and darkness to obscure the graphics and omit pop-ins, which, in turn, helped establish the game's atmosphere and mystery. The player character of Silent Hill is an "[[everyman]]", unlike [[Survival horror]] games focused on protagonists with combat training.
